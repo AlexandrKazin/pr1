@@ -1,0 +1,60 @@
+## Игнорирование файлов и папок, создаваемых Visual Studio / .NET
+
+# Папки сборки
+bin/
+obj/
+
+# Файлы настроек пользователя
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Файлы конфигурации, специфичные для машины
+appsettings.*.json   # например, appsettings.Development.json (если не нужно хранить в репозитории)
+secrets.json         # secrets файлы для разработки
+
+# Папки, создаваемые инструментами
+.vs/
+.idea/
+.vscode/
+
+# Результаты тестов
+TestResults/
+
+# NuGet пакеты (обычно не хранятся в репозитории)
+packages/
+*.nupkg
+
+# Файлы логов и базы данных
+*.log
+*.sqlite
+*.db
+
+# Временные файлы
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# Файлы, создаваемые приложениями для публикации
+publish/
+PublishProfiles/
+
+# Файлы, создаваемые различными инструментами (ReSharper, VS Code и т.д.)
+_ReSharper*/
+*.ReSharper
+*.ReSharper.user
+*.DotSettings.user
+
+# Прочие
+*.swp
+*~
+*.bak
+*.orig
+*.old
+*.pid
+*.seed
+*.pid.lock
